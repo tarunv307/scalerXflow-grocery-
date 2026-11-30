@@ -14,6 +14,7 @@
         rel="stylesheet">
 
     <!-- Tailwind CSS -->
+    <script src="script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
 
     <!-- FontAwesome (Icons) -->
@@ -29,139 +30,7 @@
     <!-- Vanilla Tilt for 3D Hover Effects -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Outfit', 'sans-serif'],
-                        display: ['Space Grotesk', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: '#6366F1', // Indigo
-                        brandDark: '#4338CA',
-                        dark: '#0B0F19', // Deep dark for contrast sections
-                        light: '#F8FAFC',
-                    },
-                    animation: {
-                        'blob': 'blob 10s infinite',
-                        'spin-slow': 'spin 8s linear infinite',
-                    },
-                    keyframes: {
-                        blob: {
-                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
-                            '33%': { transform: 'translate(40px, -60px) scale(1.2)' },
-                            '66%': { transform: 'translate(-30px, 30px) scale(0.8)' },
-                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body {
-            background-color: #F8FAFC;
-            color: #0F172A;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Custom Cursor (Optional for Premium feel) */
-        .cursor-dot {
-            width: 8px;
-            height: 8px;
-            background-color: #6366F1;
-            border-radius: 50%;
-            position: fixed;
-            pointer-events: none;
-            z-index: 9999;
-            transform: translate(-50%, -50%);
-            transition: width 0.2s, height 0.2s;
-        }
-
-        .cursor-outline {
-            width: 40px;
-            height: 40px;
-            border: 1px solid rgba(99, 102, 241, 0.5);
-            border-radius: 50%;
-            position: fixed;
-            pointer-events: none;
-            z-index: 9998;
-            transform: translate(-50%, -50%);
-            transition: transform 0.1s ease-out, width 0.2s, height 0.2s, background-color 0.2s;
-        }
-
-        a:hover~.cursor-outline {
-            width: 60px;
-            height: 60px;
-            background-color: rgba(99, 102, 241, 0.1);
-            border-color: transparent;
-        }
-
-        /* Gradient Text */
-        .text-gradient {
-            background: linear-gradient(135deg, #6366F1, #0EA5E9, #8B5CF6);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-size: 200% auto;
-            animation: shine 3s linear infinite;
-        }
-
-        @keyframes shine {
-            to {
-                background-position: 200% center;
-            }
-        }
-
-        /* Glassmorphism */
-        .glass {
-            background: rgba(255, 255, 255, 0.6);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.8);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
-        }
-
-        .glass-dark {
-            background: rgba(11, 15, 25, 0.8);
-            backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        /* Hide scrollbar for cleaner look */
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #F1F5F9;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #CBD5E1;
-            border-radius: 10px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94A3B8;
-        }
-
-        /* GSAP Initial States */
-        .gsap-fade-up {
-            opacity: 0;
-            transform: translateY(50px);
-        }
-
-        /* Image Frame */
-        .profile-frame {
-            border-radius: 2rem;
-            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.15);
-            position: relative;
-            z-index: 10;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body class="antialiased relative">
@@ -289,7 +158,8 @@
                         data-tilt-ignore>
                         <div
                             class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-brand text-xl">
-                            <i class="fa-solid fa-code"></i></div>
+                            <i class="fa-solid fa-code"></i>
+                        </div>
                         <div>
                             <p class="text-xs text-slate-500 font-bold">Role</p>
                             <p class="text-sm text-dark font-black">Full-Stack Dev</p>
@@ -300,7 +170,8 @@
                         data-tilt-ignore>
                         <div
                             class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-500 text-xl">
-                            <i class="fa-solid fa-brain"></i></div>
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
                         <div>
                             <p class="text-xs text-slate-500 font-bold">Focus</p>
                             <p class="text-sm text-dark font-black">AI & Voice</p>
@@ -387,7 +258,8 @@
                         <div>
                             <div
                                 class="inline-block bg-brand/20 text-brand px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase mb-3">
-                                <i class="fa-solid fa-star mr-1"></i> Live Production App</div>
+                                <i class="fa-solid fa-star mr-1"></i> Live Production App
+                            </div>
                             <h3 class="text-3xl font-display font-bold text-white">Vani ERP</h3>
                             <p class="text-slate-400 font-medium mt-1">Siri-like AI Voice Assistant for Store Management
                             </p>
@@ -460,7 +332,8 @@
                             <h3 class="text-2xl font-display font-bold text-white">Mitra AI Voice Platform</h3>
                             <div
                                 class="w-10 h-10 bg-blue-500/20 text-blue-400 rounded-full flex items-center justify-center">
-                                <i class="fa-solid fa-wave-square"></i></div>
+                                <i class="fa-solid fa-wave-square"></i>
+                            </div>
                         </div>
                         <p class="text-slate-400 text-sm leading-relaxed mb-6">A centralized voice engine for Indian
                             languages. Built a custom pronunciation dictionary and audio DSP pipeline to fix
@@ -482,7 +355,8 @@
                             <h3 class="text-2xl font-display font-bold text-white">BahiKhata</h3>
                             <div
                                 class="w-10 h-10 bg-purple-500/20 text-purple-400 rounded-full flex items-center justify-center">
-                                <i class="fa-solid fa-book"></i></div>
+                                <i class="fa-solid fa-book"></i>
+                            </div>
                         </div>
                         <p class="text-slate-400 text-sm leading-relaxed mb-6">A zero-typing digital ledger for Kirana
                             stores. Features WebRTC microphone noise reduction, offline-first SQLite queueing, and a
@@ -624,117 +498,6 @@
         <p>&copy; 2024 Tarun V. Designed & Built with ❤️ as a Solo Developer.</p>
     </footer>
 
-    <!-- SCRIPTS -->
-    <script>
-        // 1. Initialize GSAP
-        gsap.registerPlugin(ScrollTrigger);
-
-        // 2. Typed.js (Typing Effect)
-        var typed = new Typed('#typed-text', {
-            strings: ['Voice-First AI Apps.', 'Scalable Backends.', 'Siri-like Agents.'],
-            typeSpeed: 50,
-            backSpeed: 30,
-            loop: true,
-            smartBackspace: true
-        });
-
-        // 3. GSAP Animations for Hero & Sections
-        gsap.utils.toArray('.gsap-fade-up').forEach(function (elem) {
-            gsap.fromTo(elem,
-                { y: 50, opacity: 0 },
-                {
-                    y: 0,
-                    opacity: 1,
-                    duration: 1,
-                    ease: "power3.out",
-                    scrollTrigger: {
-                        trigger: elem,
-                        start: "top 85%", // Trigger when element is 85% from top
-                        toggleActions: "play none none reverse"
-                    }
-                }
-            );
-        });
-
-        // 4. Number Counter Animation
-        const counters = document.querySelectorAll('.counter-value');
-        counters.forEach(counter => {
-            ScrollTrigger.create({
-                trigger: counter,
-                start: "top 90%",
-                onEnter: () => {
-                    gsap.to(counter, {
-                        innerText: counter.getAttribute('data-target'),
-                        duration: 2,
-                        snap: { innerText: 1 },
-                        ease: "power2.out"
-                    });
-                }
-            });
-        });
-
-        // 5. Skills Progress Bar Animation
-        const skillBars = document.querySelectorAll('.skill-bar');
-        skillBars.forEach(bar => {
-            ScrollTrigger.create({
-                trigger: bar,
-                start: "top 90%",
-                onEnter: () => {
-                    gsap.to(bar, {
-                        width: bar.getAttribute('data-width'),
-                        duration: 1.5,
-                        ease: "power3.out"
-                    });
-                }
-            });
-        });
-
-        // 6. Mobile Menu Toggle
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
-        document.querySelectorAll('#mobile-menu a').forEach(link => {
-            link.addEventListener('click', () => menu.classList.add('hidden'));
-        });
-
-        // 7. Navbar Scroll Effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-md');
-            } else {
-                navbar.classList.remove('shadow-md');
-            }
-        });
-
-        // 8. Initialize Vanilla Tilt for 3D Cards
-        VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {
-            max: 10,
-            speed: 400,
-            glare: true,
-            "max-glare": 0.2,
-        });
-
-        // 9. Custom Cursor Logic
-        const cursorDot = document.querySelector('.cursor-dot');
-        const cursorOutline = document.querySelector('.cursor-outline');
-
-        window.addEventListener('mousemove', (e) => {
-            const posX = e.clientX;
-            const posY = e.clientY;
-
-            cursorDot.style.left = `${posX}px`;
-            cursorDot.style.top = `${posY}px`;
-
-            // Slight delay for the outline for a smooth feel
-            cursorOutline.animate({
-                left: `${posX}px`,
-                top: `${posY}px`
-            }, { duration: 500, fill: "forwards" });
-        });
-    </script>
 </body>
 
 </html>
